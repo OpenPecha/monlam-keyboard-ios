@@ -15,13 +15,13 @@ class TibetanKeyboardLayoutService: KeyboardLayout.StandardService {
             case .lowercased, .auto:
                 layout.itemRows[0][0].action = .character("྄")
                 layout.itemRows[0][1].action = .character("ཉ")
-                layout.itemRows[0][2].action = .character("ེ")
+                layout.itemRows[0][2].action = .character(" ེ")
                 layout.itemRows[0][3].action = .character("ར")
                 layout.itemRows[0][4].action = .character("ཏ")
                 layout.itemRows[0][5].action = .character("ཡ")
                 layout.itemRows[0][6].action = .character("ུ")
-                layout.itemRows[0][7].action = .character("ི")
-                layout.itemRows[0][8].action = .character("ོ")
+                layout.itemRows[0][7].action = .character(" ི")
+                layout.itemRows[0][8].action = .character(" ོ")
                 layout.itemRows[0][9].action = .character("པ")
 
                 layout.itemRows[1][1].action = .character("འ")
